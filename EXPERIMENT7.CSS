@@ -1,0 +1,49 @@
+body {
+    font-family: "Times New Roman", Times, serif;
+    margin: 20px;
+}
+
+/* Block: takes full width */
+.header {
+    display: block;
+    background-color: #d3d3d3;
+    text-align: center;
+    padding: 15px;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+/* Inline: stays within the line */
+.header span {
+    display: inline;
+    color: red;
+}
+
+/* Inline-block: horizontal items with padding/margin */
+.nav-inline-block {
+    margin-bottom: 10px;
+}
+
+.nav-inline-block a {
+    display: inline-block;
+    background-color: #add8e6;
+    color: #0000ee;
+    padding: 8px 12px;
+    margin-right: 5px;
+    text-decoration: underline;
+}
+
+/* Float: arranges links side-by-side */
+.nav-float a {
+    float: left;
+    background-color: #90ee90;
+    color: #0000ee;
+    padding: 8px 12px;
+    margin-right: 8px;
+    text-decoration: underline;
+}
+
+/* Clear: resets float layout */
+.clear {
+    clear: both;
+}
