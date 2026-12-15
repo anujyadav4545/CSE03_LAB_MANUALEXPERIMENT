@@ -3,7 +3,7 @@ body {
     margin: 20px;
 }
 
-/* Block: takes full width */
+ 
 .header {
     display: block;
     background-color: #d3d3d3;
@@ -13,13 +13,13 @@ body {
     margin-bottom: 15px;
 }
 
-/* Inline: stays within the line */
+ 
 .header span {
     display: inline;
     color: red;
 }
 
-/* Inline-block: horizontal items with padding/margin */
+ 
 .nav-inline-block {
     margin-bottom: 10px;
 }
@@ -33,7 +33,7 @@ body {
     text-decoration: underline;
 }
 
-/* Float: arranges links side-by-side */
+ 
 .nav-float a {
     float: left;
     background-color: #90ee90;
@@ -43,7 +43,7 @@ body {
     text-decoration: underline;
 }
 
-/* Clear: resets float layout */
+ 
 .clear {
     clear: both;
 }
